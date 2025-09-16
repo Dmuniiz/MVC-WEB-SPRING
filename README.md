@@ -10,6 +10,7 @@ One of the main focuses was the security layer and response from controllers to 
 - Spring Framework 3.5.5
 - MySQL
 - Thymeleaf
+- Bootstrap
 - Lombok
 - Vue.js (CDN)
 - Maven
